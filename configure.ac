@@ -81,13 +81,13 @@ AS_IF([test "x$with_sphinx" = "xyes"],
 # with OpenBSD and FreeBSD.
 AC_PROG_CC([cc gcc clang])
 AC_PROG_CPP
+AC_PROG_AR
 AC_PROG_MAKE_SET
 AC_PROG_LN_S
 AC_PROG_INSTALL
 AC_PROG_MKDIR_P
 AC_PROG_RANLIB
 AC_CHECK_TOOL(RC, windres, no)
-AC_PATH_PROG(AR, ar)
 AC_PATH_PROG(RM, rm)
 AC_PATH_PROG(MV, mv)
 AC_PATH_PROG(CP, cp)
